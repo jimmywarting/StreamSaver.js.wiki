@@ -1,1 +1,25 @@
 Welcome to the StreamSaver.js wiki!
+
+- <a href="#user-content-introduction">Introduction</a>
+- <a href="#user-content-introduction">Changelog</a>
+- <a href="#user-content-compatibility-table">Compatibility table</a>
+- <a href="#user-content-changes-to-the-code">The components</a>
+  - <a href="#user-content-streamsaverjs">StreamSaver.js</a>
+  - <a href="#user-content-swjs">sw.js</a>
+  - <a href="#user-content-mitmhtml">mitm.html</a>
+  - <a href="#user-content-pinghtml">ping.html</a>
+  - <a href="#user-content-pingjs">ping.js</a>
+- <a href="#user-content-changes-to-functionality">How it works</a> - (under the hood)
+  - <a href="#user-content-download-from-iframe">Download from <code>&lt;iframe&gt;</code></a>
+  - <a href="#user-content-pinging-on-chromeopera">Pinging on Chrome/Opera</a>
+  - <a href="#user-content-web-extensions-background-page-on-chromeopera">Web Extension's background page on Chrome/Opera</a>
+  - <a href="#user-content-http-pages-on-firefox">HTTP pages on Firefox</a>
+  - <a href="#user-content-web-extensions-on-firefox">Web Extensions on Firefox</a>
+- <a href="#user-content-examples-for-testing">Examples for testing</a>
+  - <a href="#user-content-web-extensions-background-page-download">Web Extension's background page download</a>
+  - <a href="#user-content-web-extensions-page-on-a-tab-download">Web Extension's page on a tab download</a>
+  - <a href="#user-content-web-page-on-http">Web page on HTTP</a>
+  - <a href="#user-content-web-page-on-https">Web page on HTTPS</a>
+- <a href="#user-content-things-to-look-forward-to">Things to look forward to</a>
+  - <a href="#user-content-transferable-streams">Transferable Streams</a>
+  - <a href="#user-content-starting-service-worker-from-moz-extension">Starting Service Worker from <code>moz-extension://*</code></a>
